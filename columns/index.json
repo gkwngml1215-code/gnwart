@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "face-flat-wart-foundation-concealer-puff-brush-hygiene",
+      "title": "강남 얼굴 편평사마귀, 파운데이션·컨실러로 가려도 될까요? 퍼프·브러시·스펀지 위생은 어떻게 관리하나요?",
+      "category": "편평사마귀",
+      "cardSummary": "얼굴 편평사마귀를 베이스 메이크업으로 가리는 것 자체보다, 바르는 방식과 퍼프·브러시·스펀지 관리가 번짐에 더 큰 영향을 줍니다. 가릴 때와 지울 때, 도구를 씻을 때 지킬 기준을 정리했습니다.",
+      "image": "assets/images/doctor-hong.jpg",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16"
+    },
+    {
       "slug": "flat-wart-early-signs-first-bumps-when-to-visit",
       "title": "강남 편평사마귀 초기 신호, 처음 한두 개 보일 때 어떤 모양이고 언제 진료받아야 할까요?",
       "category": "편평사마귀",
