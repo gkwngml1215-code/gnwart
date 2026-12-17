@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "wart-types-flat-common-plantar-difference",
+      "title": "강남 편평사마귀, 보통사마귀·발바닥 사마귀와 어떻게 다르고 치료는 어떻게 달라지나요?",
+      "category": "편평사마귀",
+      "cardSummary": "편평사마귀·보통사마귀·족저사마귀·손발톱 주위 사마귀는 같은 바이러스에서 시작하지만 모양과 부위, 번지는 경로가 다릅니다. 종류별 차이와 치료 접근을 표로 정리했습니다.",
+      "image": "assets/images/doctor-hong.jpg",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18"
+    },
+    {
       "slug": "face-flat-wart-foundation-concealer-puff-brush-hygiene",
       "title": "강남 얼굴 편평사마귀, 파운데이션·컨실러로 가려도 될까요? 퍼프·브러시·스펀지 위생은 어떻게 관리하나요?",
       "category": "편평사마귀",
