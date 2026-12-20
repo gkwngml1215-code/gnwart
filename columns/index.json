@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-home-remedy-job-tears-tea-tree-vinegar-pharmacy-ointment",
+      "title": "강남 편평사마귀, 율무·티트리오일·사과식초 같은 민간요법이나 약국 사마귀 연고를 발라도 될까요?",
+      "category": "편평사마귀",
+      "cardSummary": "율무·티트리오일·사과식초 같은 민간요법과 약국 사마귀 연고는 얼굴처럼 얇은 피부의 편평사마귀에 자극과 색소 변화를 남길 수 있습니다. 각 방법의 특징과 바르다가 멈춰야 할 신호를 표로 정리했습니다.",
+      "image": "assets/images/doctor-hong.jpg",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21"
+    },
+    {
       "slug": "wart-types-flat-common-plantar-difference",
       "title": "강남 편평사마귀, 보통사마귀·발바닥 사마귀와 어떻게 다르고 치료는 어떻게 달라지나요?",
       "category": "편평사마귀",
