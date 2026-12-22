@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-laser-removal-red-brown-marks-fading-care",
+      "title": "강남 편평사마귀 레이저 제거 후 남은 붉은 자국·갈색 자국, 언제 옅어지고 어떻게 관리하나요?",
+      "category": "치료 후 관리",
+      "cardSummary": "편평사마귀를 레이저로 제거한 자리에 남는 붉은 자국과 갈색 자국(색소침착)은 생기는 이유와 옅어지는 속도가 다릅니다. 시기별로 챙길 관리와 피해야 할 행동, 재진이 필요한 신호를 정리했습니다.",
+      "image": "assets/images/doctor-hong.jpg",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23"
+    },
+    {
       "slug": "flat-wart-home-remedy-job-tears-tea-tree-vinegar-pharmacy-ointment",
       "title": "강남 편평사마귀, 율무·티트리오일·사과식초 같은 민간요법이나 약국 사마귀 연고를 발라도 될까요?",
       "category": "편평사마귀",
