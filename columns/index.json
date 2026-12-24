@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-atopic-dermatitis-sensitive-dry-skin-barrier",
+      "title": "강남 편평사마귀, 아토피 피부염·민감하고 건조한 피부일 때 더 잘 번지나요? 피부장벽은 어떻게 지키나요?",
+      "category": "편평사마귀",
+      "cardSummary": "아토피 피부염이나 민감하고 건조한 피부에서 편평사마귀가 넓게 퍼지기 쉬운 이유를 피부장벽과 긁는 습관의 관점에서 설명하고, 아토피 피부 변화와의 구분, 세안·보습·생활 습관, 치료 시기와 치료 후 관리를 정리했습니다.",
+      "image": "assets/images/doctor-hong.jpg",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25"
+    },
+    {
       "slug": "flat-wart-laser-removal-red-brown-marks-fading-care",
       "title": "강남 편평사마귀 레이저 제거 후 남은 붉은 자국·갈색 자국, 언제 옅어지고 어떻게 관리하나요?",
       "category": "치료 후 관리",
