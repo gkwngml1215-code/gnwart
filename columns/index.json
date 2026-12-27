@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-first-visit-examination-treatment-plan",
+      "title": "강남 편평사마귀 첫 진료, 진료실에서는 무엇을 보고 어떤 순서로 치료 계획을 세우나요?",
+      "category": "편평사마귀",
+      "cardSummary": "편평사마귀 첫 진료에서는 병변의 개수·분포·색·두께를 확인하고, 쥐젖·비립종·검버섯 같은 닮은 병변을 감별한 뒤 생활 습관 문진을 거쳐 치료 계획을 세웁니다. 진료실에서 살피는 항목과 순서를 표로 정리했습니다.",
+      "image": "assets/images/doctor-hong.jpg",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28"
+    },
+    {
       "slug": "flat-wart-atopic-dermatitis-sensitive-dry-skin-barrier",
       "title": "강남 편평사마귀, 아토피 피부염·민감하고 건조한 피부일 때 더 잘 번지나요? 피부장벽은 어떻게 지키나요?",
       "category": "편평사마귀",
