@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "ear-flat-wart-earphone-mask-strap-glasses-earring-contact",
+      "title": "강남 귀·귀 뒤 편평사마귀, 이어폰·마스크 끈·안경다리가 닿는 자리를 따라 번질 수 있을까요?",
+      "category": "편평사마귀",
+      "cardSummary": "귓바퀴와 귀 뒤는 이어폰·헤드폰, 마스크 끈, 안경다리, 귀걸이, 머리카락을 넘기는 손이 반복해서 닿는 자리입니다. 접촉과 번짐의 관계, 귀 부위 치료 시 고려점과 회복 관리를 표와 함께 정리했습니다.",
+      "image": "assets/images/doctor-hong.jpg",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30"
+    },
+    {
       "slug": "flat-wart-first-visit-examination-treatment-plan",
       "title": "강남 편평사마귀 첫 진료, 진료실에서는 무엇을 보고 어떤 순서로 치료 계획을 세우나요?",
       "category": "편평사마귀",
