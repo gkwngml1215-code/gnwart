@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "trunk-flat-wart-bra-strap-backpack-belt-scrubbing-friction",
+      "title": "강남 가슴·등·배 편평사마귀, 속옷 끈·백팩·벨트나 때밀이 마찰로 번질 수 있을까요?",
+      "category": "편평사마귀",
+      "cardSummary": "옷에 가려 늦게 발견되는 가슴·등·배 편평사마귀. 속옷 끈·백팩 어깨끈·벨트 마찰과 목욕탕 때밀이가 번짐과 어떤 관계가 있는지, 비슷한 몸통 병변과의 구분과 생활 관리법을 정리했습니다.",
+      "image": "assets/images/doctor-hong.jpg",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01"
+    },
+    {
       "slug": "ear-flat-wart-earphone-mask-strap-glasses-earring-contact",
       "title": "강남 귀·귀 뒤 편평사마귀, 이어폰·마스크 끈·안경다리가 닿는 자리를 따라 번질 수 있을까요?",
       "category": "편평사마귀",
